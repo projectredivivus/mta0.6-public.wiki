@@ -1,0 +1,100 @@
+__FORCETOC__
+== Cheats ==
+{| class="wikitable sortable" width="100%"
+|-
+! scope="col"| Description
+! scope="col"| Address
+! scope="col"| Data type
+! scope="col"| Notes
+|-
+| ABITDRIEG
+| 0x4AC099
+| Byte
+| Changes the weather to very overcast.
+|-
+| ALOVELYDAY
+| 0x4AC04E
+| Byte
+| Changes the weather to sunny.
+|-
+| APLEASANTDAY
+| 0x4AC009
+| Byte
+| Changes the weather to slightly overcast.
+|-
+| CANTSEEATHING
+| 0x4AC129
+| Byte
+| Changes the weather to foggy.
+|-
+| CATSANDDOGS
+| 0x4AC0DE
+| Byte
+| Changes the weather to stormy.
+|-
+| LEAVEMEALONE
+| 0x4ABFC4
+| Byte
+| Resets wanted level to 0.
+|-
+| PANZER
+| 0x4AC14B
+| Byte
+| Spawns a Rhino tank.
+|-
+| YOUWONTTAKEMEALIVE
+| 0x4ABF4C
+| Byte
+| Increases wanted level by 1 star.
+|}
+
+== Game ==
+{| class="wikitable sortable" width="100%"
+|-
+! scope="col"| Description
+! scope="col"| Address
+! scope="col"| Data type
+! scope="col"| Notes
+|-
+| Gravity
+| 0x68F5F0
+| Float
+|-
+| Size of the moon
+| 0x695680
+| 4 bytes
+|}
+
+== Police ==
+{| class="wikitable sortable" width="100%"
+|-
+! scope="col"| Description
+! scope="col"| Address
+! scope="col"| Data type
+! scope="col"| Notes
+|-
+| Police Officer skin
+| 0x4ED762
+| Byte
+| Model needs to be loaded.
+|-
+| Police Officer skin (when wanted)
+| 0x4ED76B
+| Byte
+| Model needs to be loaded.
+|-
+| SWAT skin
+| 0x4ED7C3
+| Byte
+| Model needs to be loaded.
+|-
+| FBI skin
+| 0x4ED812
+| Byte
+| Model needs to be loaded.
+|-
+| Army skin
+| 0x4ED834
+| Byte
+| Model needs to be loaded.
+|}
