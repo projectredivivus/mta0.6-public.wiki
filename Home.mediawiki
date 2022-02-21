@@ -1,0 +1,23 @@
+Welcome to the MTA 0.6 wiki!
+
+Here you will find some helpful information regarding Project Redivivus and it's work with Multi Theft Auto 0.6. You can also find more information at the [https://wiki.multitheftauto.com/wiki/Main_Page Multi Theft Auto Wiki] and its [https://wiki.multitheftauto.com/wiki/Archive archive].
+
+You can read more about Project Redivivus [https://www.projectredivivus.com/viewtopic.php?f=6&t=3 here].
+<br />Additionally, you can find out more about Blue for Multi Theft Auto [https://wiki.multitheftauto.com/index.php here].
+
+<div style="border: 1px dotted #AAAAAA;padding:4px 8px 8px 8px;margin:10px;">
+
+====Scripting====
+* [http://lua-users.org/wiki/TutorialDirectory Lua Tutorial]
+* [[Lua Functions]]
+* [[Lua Events]]
+
+</div>
+
+<div style="border: 1px dotted #AAAAAA;padding:4px 8px 8px 8px;margin:10px;">
+
+====Development====
+* [[GTA III Memory Addresses]]
+* [[GTA:VC Memory Addresses]]
+
+</div>
